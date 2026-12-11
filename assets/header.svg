@@ -1,0 +1,25 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#0B1220"/><stop offset=".55" stop-color="#101B2D"/><stop offset="1" stop-color="#07111D"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#55D6BE"/><stop offset="1" stop-color="#6AA9FF"/>
+  </linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" stroke="#8BA3BF" stroke-opacity=".10"/>
+  </pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<circle cx="1010" cy="150" r="155" stroke="#55D6BE" stroke-opacity=".13"/>
+<circle cx="1010" cy="150" r="112" stroke="#6AA9FF" stroke-opacity=".18"/>
+<path d="M760 225L840 180L900 198L970 112L1040 145L1125 65" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#55D6BE"><circle cx="840" cy="180" r="5"/><circle cx="900" cy="198" r="5"/><circle cx="970" cy="112" r="5"/><circle cx="1040" cy="145" r="5"/><circle cx="1125" cy="65" r="5"/></g>
+<g opacity=".7" stroke="#6AA9FF" stroke-width="2"><path d="M875 252V220M900 252V205M925 252V230M950 252V190M975 252V215M1000 252V170"/></g>
+<rect x="64" y="54" width="5" height="190" rx="2.5" fill="url(#accent)"/>
+<text x="96" y="112" fill="#F3F7FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="1">ARYAN DHAWAN</text>
+<text x="98" y="155" fill="#B8C7D9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="2">BUSINESS ANALYTICS / DATA INTELLIGENCE</text>
+<text x="98" y="195" fill="#7DDCCB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="3">RESEARCH · STRATEGY · TECHNOLOGY</text>
+<text x="98" y="258" fill="#8FA2B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">GITHUB.COM/ARY888AND</text>
+</svg>
