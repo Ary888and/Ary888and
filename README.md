@@ -51,6 +51,12 @@ Personal website project.
 </tr>
 </table>
 
+### KECO — Environmental Intelligence Platform
+
+An AI-powered environmental intelligence platform described in the repository as combining environmental data, real-time analytics, AQI intelligence, public-health guidance, and AI-powered explanations.
+
+[Explore the repository →](https://github.com/Ary888and/KECO)
+
 ## Areas of interest
 
 | Area | What I explore |
