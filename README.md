@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=27&duration=3200&pause=900&color=D8B66B&center=true&vCenter=true&width=760&lines=Hello%2C+I'm+Aryan+Dhawan;Business+Analytics+%7C+Data+Intelligence;Turning+Data+Into+Business+Decisions" alt="Animated introduction: Aryan Dhawan, Business Analytics"/>
-
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/terminal-hero.svg" width="100%" alt="Aryan Dhawan — animated champagne-gold terminal portfolio"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/story-hero.svg" width="100%" alt="Aryan Dhawan — From better questions to clearer decisions"/>
 
 <a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LINKEDIN-D8B66B?style=for-the-badge&logo=linkedin&logoColor=111111" alt="LinkedIn"/></a>
 <a href="https://github.com/Ary888and"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=F4EBD7" alt="GitHub"/></a>
@@ -15,52 +13,62 @@
 
 ---
 
-## About me
+## The story so far
 
-I’m a BBA Business Analytics student at **Bennett University** (Class of 2027), interested in using data to understand business performance, improve operations, and support better decisions.
+I’m **Aryan Dhawan**, a BBA Business Analytics student at **Bennett University** (Class of 2027).
 
-My work starts with the business question—not the chart. I focus on preparing reliable data, defining useful metrics, exploring patterns, and communicating what the evidence can and cannot tell us.
+My interest in analytics comes from a simple idea: behind every business problem is a question worth investigating. I enjoy understanding how things work, finding patterns in information, and translating what the evidence says into a clearer next step.
 
-- 🎓 BBA Business Analytics student
-- 📊 Interested in Business Analysis, Data Analytics and Business Intelligence
-- 🔎 Exploring customer, supply chain and workforce analytics
-- 🧰 Tools: Excel, MySQL / SQL, Python and Power BI
+I’m building my skills at the intersection of business understanding and data: learning the tools, asking better questions, and creating projects that connect analysis with practical decisions.
 
-## Featured projects
+<div align="center">
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/journey.svg" width="100%" alt="My journey: curiosity, analysis, insight, impact"/>
+</div>
 
-### Customer intelligence — completed project
+## Chapter 01 — What drives me
+
+- **Curiosity:** start with the business question and challenge assumptions.
+- **Analysis:** prepare data, explore patterns, and define meaningful metrics.
+- **Communication:** explain findings clearly, including limitations and context.
+- **Impact:** connect insights to decisions that can make a practical difference.
+
+I believe a useful dashboard is more than a collection of charts. It should help someone understand what is happening, why it might be happening, and what they should investigate next.
+
+## Chapter 02 — Projects & experiments
+
+### 01 / Customer intelligence
 
 <a href="https://github.com/Ary888and/AI-Telecom-Customer-Churn-Analytics"><img src="assets/project-churn.svg" width="100%" alt="Telecom customer churn dashboard preview"/></a>
 
 **[AI Telecom Customer Churn Analytics →](https://github.com/Ary888and/AI-Telecom-Customer-Churn-Analytics)**
 
-Explores customer churn, contract patterns, service choices and tenure to frame customer-retention questions.
+A completed analytics project exploring customer churn, contract patterns, service choices, and tenure to frame customer-retention questions.
 
 **Tools:** Power BI · Power Query · DAX
 
-### Operations intelligence — in development
+### 02 / Operations intelligence
 
 <img src="assets/project-supply-chain.svg" width="100%" alt="Supply chain inventory dashboard concept preview"/>
 
-**Supply Chain & Inventory Optimization**
+**Supply Chain & Inventory Optimization** · *In development*
 
-Investigating inventory health, stockout exposure, slow-moving products, supplier reliability and replenishment performance.
+Exploring inventory health, stockout exposure, slow-moving products, supplier reliability, and replenishment performance.
 
 **Tools planned:** Excel · MySQL / SQL · Python · Power BI
 
-### People intelligence — in development
+### 03 / People intelligence
 
 <img src="assets/project-hr-analytics.svg" width="100%" alt="HR attrition dashboard concept preview"/>
 
-**HR Analytics & Employee Attrition**
+**HR Analytics & Employee Attrition** · *In development*
 
-Exploring workforce attrition patterns across tenure, departments, job roles, overtime and employee experience indicators.
+Exploring workforce attrition patterns across tenure, departments, job roles, overtime, and employee experience indicators.
 
 **Tools planned:** Excel · MySQL / SQL · Python · Power BI
 
-<sub>Supply chain and HR previews are design concepts, not completed analyses. Findings and metrics will be added after validation.</sub>
+<sub>Development previews are concepts, not completed analyses. Findings and metrics will be added after validation.</sub>
 
-## Analytics toolkit
+## Chapter 03 — My toolkit
 
 <div align="center">
 
@@ -72,39 +80,45 @@ Exploring workforce attrition patterns across tenure, departments, job roles, ov
 
 </div>
 
-**Working areas:** data cleaning · PivotTables · KPI reporting · SQL joins and aggregations · Python data preparation · Power Query · DAX · dashboard design · business problem framing.
+**Areas I’m developing:** data cleaning · PivotTables · KPI reporting · SQL joins and aggregations · Python data preparation · Power Query · DAX · dashboard design · business problem framing.
 
-## Contribution activity
+## Chapter 04 — The learning log
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" width="100%" alt="GitHub contribution snake animation — dark mode"/>
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg#gh-light-mode-only" width="100%" alt="GitHub contribution snake animation — light mode"/>
-
-<sub>Contribution activity is generated from GitHub's contribution calendar.</sub>
-
-</div>
-
-## GitHub activity
+I use GitHub to document my learning, build projects, test ideas, and improve through iteration. The work here is a record of that process—not a claim to have everything figured out.
 
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ary888and&theme=github_dark" width="100%" alt="GitHub profile activity summary"/>
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ary888and&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages"/>
+
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" width="100%" alt="GitHub contribution snake animation — dark mode"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg#gh-light-mode-only" width="100%" alt="GitHub contribution snake animation — light mode"/>
+
+<sub>Activity visuals are generated by their respective GitHub services and may take time to load.</sub>
+
 </div>
 
-## Education
+## Chapter 05 — Outside the repositories
+
+**Education**
 
 **Bennett University**  
 Bachelor of Business Administration — Business Analytics  
 Expected graduation: 2027
 
-## Connect
+I’m interested in business analysis, data analytics, business intelligence, customer insights, and the ways technology can improve how organisations make decisions.
+
+## The next chapter
+
+I’m continuing to learn, build, and refine—one question, one dataset, and one project at a time.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-D8B66B?style=for-the-badge&logo=linkedin&logoColor=111111" alt="Connect on LinkedIn"/></a>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/story-footer.svg" width="100%" alt="The next chapter is built, not predicted."/>
 
-*Curious by design · Analytical by nature*
+<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LET'S_CONNECT-D8B66B?style=for-the-badge&logo=linkedin&logoColor=111111" alt="Let's connect on LinkedIn"/></a>
+
+*Thanks for stopping by. Every repository tells a story—this is mine.*
 
 </div>
