@@ -1,12 +1,16 @@
-name: Generate contribution snake
+name: Generate premium contribution snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -14,17 +18,20 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Generate contribution snake
+      - name: Generate custom dark contribution animation
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=%2365E6D0&color_dots=%230B1424,%23162B3A,%23234B5A,%233A8F8B,%2378F0D5
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2396A9FF&color_dots=%230B1424,%23162B3A,%232B3556,%23566EC0,%2396A9FF
 
-      - name: Publish animation
+      - name: Publish animation to output branch
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+          force_orphan: true
