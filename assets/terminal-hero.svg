@@ -17,54 +17,54 @@
  <text x="92" y="32" fill="#A99B7D" font-family="monospace" font-size="11" letter-spacing="2">ARYAN.DHAWAN / PROFILE.SYS</text>
  <text x="1120" y="32" fill="#9D8758" font-family="monospace" font-size="10" text-anchor="end">SESSION: ACTIVE</text>
  <!-- Personal ASCII portrait, generated from the supplied profile photo -->
- <rect x="42" y="78" width="420" height="342" rx="13" fill="#0C0D0F" stroke="#8D7141" stroke-opacity=".55"/>
- <text x="66" y="108" fill="#D8B66B" font-family="monospace" font-size="11" letter-spacing="1.8">[ IDENTITY / ARYAN DHAWAN ]</text>
- <g font-family="monospace" font-size="7.5" letter-spacing=".28" fill="url(#gold)" text-anchor="middle">
- <text x="252" y="143">------=============+++++++++++++++++++++=============-----</text>
- <text x="252" y="150.7">-----==========++++++++++++=++++++++++++++++===========---</text>
- <text x="252" y="158.4">---========+++++++++++++=-..:-----=++++++++++++===========</text>
- <text x="252" y="166.1">--========+++++++++++=-.           :++++++++++++++========</text>
- <text x="252" y="173.8">========+++++++++++-.               .=++++++++++++++======</text>
- <text x="252" y="181.5">=======+++++++++++=                   =******+++++++++====</text>
- <text x="252" y="189.2">=====+++++++++++++:       ...         .*********+++++++===</text>
- <text x="252" y="196.9">====++++++++*****+    .-:...          .***********++++++==</text>
- <text x="252" y="204.6">===+++++++********:  =++#+:           :************++++++=</text>
- <text x="252" y="212.3">===++++++*********=  *+=-:==-:.   .-  -######*******++++++</text>
- <text x="252" y="220">==++++++******####*..*=-:.:=*-.....=. =########*****++++++</text>
- <text x="252" y="227.7">==+++++*****#######+:*##**##@=:==--=-.*#########*****+++++</text>
- <text x="252" y="235.4">==+++++****#########+#%@@@#%@+:+*+=+-.#%%%#######*****++++</text>
- <text x="252" y="243.10000000000002">=+++++****#######%%%#*##%%%+=..++-:==*%%%%%%######*****+++</text>
- <text x="252" y="250.8">=+++++****#####%%%%%%+*#%%##+-:-=::-#%%%%%%%%######****+++</text>
- <text x="252" y="258.5">=++++****#####%%%%%%%**###**=-:::::=%@%%%%%%%%#####*****++</text>
- <text x="252" y="266.2">=++++****####%%%%%%%@%=+*%%#*+-:-:=%@%%%%%%%%######****++</text>
- <text x="252" y="273.9">=++++***#####%%%%%%@@@%+:===--:...  -@%%%%%%%%%######***++</text>
- <text x="252" y="281.6">=++++***####%%%%%%@@@@@=:.          .%@%%%%%%%%#####****++</text>
- <text x="252" y="289.3">=++++***####%%%%%%%@@@@+ ..          .+%@%%%%%%#####****++</text>
- <text x="252" y="297">=++++***####%%%%%%%@@@@#               .-*%%%%%#####****++</text>
- <text x="252" y="304.70000000000005">=++++***#####%%%%@@%%*-.                  .-+#%%###****+++</text>
- <text x="252" y="312.4">==+++****#####%%*+-:                          :+###****+++</text>
- <text x="252" y="320.1">==++++***#####=.                                .-*****+++</text>
- <text x="252" y="327.8">===+++*****#*.                                     =**++++</text>
- <text x="252" y="335.5">===++++*****.                                       -*++++</text>
- <text x="252" y="343.20000000000005">====++++***=                                         =++++</text>
- <text x="252" y="350.9">====+++++**.                                          +++=</text>
- <text x="252" y="358.6">=====++++++                                           :+==</text>
- <text x="252" y="366.3">-=====++++=                                            ===</text>
- <text x="252" y="374">-======+++=                                            -==</text>
- <text x="252" y="381.70000000000005">--=======+-                                            :==</text>
- <text x="252" y="389.4">----=====+-                                            .=-</text>
- <text x="252" y="397.1">----======-                                            .--</text>
+ <rect x="32" y="78" width="500" height="342" rx="13" fill="#0C0D0F" stroke="#8D7141" stroke-opacity=".55"/>
+ <text x="58" y="108" fill="#D8B66B" font-family="monospace" font-size="11" letter-spacing="1.8">[ IDENTITY / ARYAN DHAWAN ]</text>
+ <g font-family="monospace" font-size="9.2" letter-spacing=".18" fill="url(#gold)" text-anchor="middle">
+ <text x="282" y="132">------=============+++++++++++++++++++++=============-----</text>
+ <text x="282" y="140.31599999999997">-----==========++++++++++++=++++++++++++++++===========---</text>
+ <text x="282" y="148.632">---========+++++++++++++=-..:-----=++++++++++++===========</text>
+ <text x="282" y="156.948">--========+++++++++++=-.           :++++++++++++++========</text>
+ <text x="282" y="165.264">========+++++++++++-.               .=++++++++++++++======</text>
+ <text x="282" y="173.58">=======+++++++++++=                   =******+++++++++====</text>
+ <text x="282" y="181.896">=====+++++++++++++:       ...         .*********+++++++===</text>
+ <text x="282" y="190.21200000000002">====++++++++*****+    .-:...          .***********++++++==</text>
+ <text x="282" y="198.528">===+++++++********:  =++#+:           :************++++++=</text>
+ <text x="282" y="206.84400000000002">===++++++*********=  *+=-:==-:.   .-  -######*******++++++</text>
+ <text x="282" y="215.16000000000003">==++++++******####*..*=-:.:=*-.....=. =########*****++++++</text>
+ <text x="282" y="223.476">==+++++*****#######+:*##**##@=:==--=-.*#########*****+++++</text>
+ <text x="282" y="231.79200000000003">==+++++****#########+#%@@@#%@+:+*+=+-.#%%%#######*****++++</text>
+ <text x="282" y="240.10800000000003">=+++++****#######%%%#*##%%%+=..++-:==*%%%%%%######*****+++</text>
+ <text x="282" y="248.42400000000004">=+++++****#####%%%%%%+*#%%##+-:-=::-#%%%%%%%%######****+++</text>
+ <text x="282" y="256.74">=++++****#####%%%%%%%**###**=-:::::=%@%%%%%%%%#####*****++</text>
+ <text x="282" y="265.056">=++++****####%%%%%%%@%=+*%%#*+-:-:=%@%%%%%%%%######****++</text>
+ <text x="282" y="273.37199999999996">=++++***#####%%%%%%@@@%+:===--:...  -@%%%%%%%%%######***++</text>
+ <text x="282" y="281.68800000000005">=++++***####%%%%%%@@@@@=:.          .%@%%%%%%%%#####****++</text>
+ <text x="282" y="290.004">=++++***####%%%%%%%@@@@+ ..          .+%@%%%%%%#####****++</text>
+ <text x="282" y="298.32000000000005">=++++***####%%%%%%%@@@@#               .-*%%%%%#####****++</text>
+ <text x="282" y="306.6360000000001">=++++***#####%%%%@@%%*-.                  .-+#%%###****+++</text>
+ <text x="282" y="314.952">==+++****#####%%*+-:                          :+###****+++</text>
+ <text x="282" y="323.26800000000003">==++++***#####=.                                .-*****+++</text>
+ <text x="282" y="331.58400000000006">===+++*****#*.                                     =**++++</text>
+ <text x="282" y="339.9">===++++*****.                                       -*++++</text>
+ <text x="282" y="348.21600000000007">====++++***=                                         =++++</text>
+ <text x="282" y="356.532">====+++++**.                                          +++=</text>
+ <text x="282" y="364.84800000000007">=====++++++                                           :+==</text>
+ <text x="282" y="373.164">-=====++++=                                            ===</text>
+ <text x="282" y="381.48">-======+++=                                            -==</text>
+ <text x="282" y="389.79600000000005">--=======+-                                            :==</text>
+ <text x="282" y="398.11199999999997">----=====+-                                            .=-</text>
+ <text x="282" y="406.42800000000005">----======-                                            .--</text>
  </g>
- <path d="M76 400H428" stroke="#D8B66B" stroke-opacity=".3"/>
- <text x="252" y="413" fill="#F4EBD7" font-family="monospace" font-size="9" letter-spacing="1.2" text-anchor="middle">BUSINESS ANALYTICS · INDIA</text>
+ <path d="M58 400H506" stroke="#D8B66B" stroke-opacity=".3"/>
+ <text x="282" y="423.6" fill="#F4EBD7" font-family="monospace" font-size="9" letter-spacing="1.2" text-anchor="middle">BUSINESS ANALYTICS · INDIA</text>
  <!-- info card -->
- <rect x="490" y="78" width="668" height="342" rx="13" fill="#0C0D0F" stroke="#8D7141" stroke-opacity=".55"/>
- <text x="520" y="109" fill="#D8B66B" font-family="monospace" font-size="11" letter-spacing="1.8">$ neofetch --profile</text>
+ <rect x="552" y="78" width="606" height="342" rx="13" fill="#0C0D0F" stroke="#8D7141" stroke-opacity=".55"/>
+ <text x="580" y="109" fill="#D8B66B" font-family="monospace" font-size="11" letter-spacing="1.8">$ neofetch --profile</text>
  <text x="520" y="158" fill="url(#ivory)" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="1">ARYAN DHAWAN</text>
- <text x="522" y="184" fill="#BBA77D" font-family="monospace" font-size="12">Business Analytics  /  Data Intelligence</text>
+ <text x="582" y="184" fill="#BBA77D" font-family="monospace" font-size="12">Business Analytics  /  Data Intelligence</text>
  <path d="M520 204H1128" stroke="#D8B66B" stroke-opacity=".25"/>
  <g font-family="monospace" font-size="13">
-  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin=".5s" dur=".6s" fill="freeze"/><text x="522" y="238" fill="#D8B66B">ROLE</text><text x="650" y="238" fill="#F4F0E7">BBA · Business Analytics</text></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin=".5s" dur=".6s" fill="freeze"/><text x="522" y="238" fill="#D8B66B">ROLE</text><text x="700" y="238" fill="#F4F0E7">BBA · Business Analytics</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.1s" dur=".6s" fill="freeze"/><text x="522" y="269" fill="#D8B66B">EDUCATION</text><text x="650" y="269" fill="#F4F0E7">Bennett University · Class of 2027</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.7s" dur=".6s" fill="freeze"/><text x="522" y="300" fill="#D8B66B">TOOLKIT</text><text x="650" y="300" fill="#F4F0E7">Excel · SQL · Python · Power BI</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.3s" dur=".6s" fill="freeze"/><text x="522" y="331" fill="#D8B66B">FOCUS</text><text x="650" y="331" fill="#F4F0E7">Retention · Operations · Workforce</text></g>
