@@ -2,6 +2,8 @@
 
 <img src="assets/header.svg" alt="Aryan Dhawan — Business Analytics and Data Intelligence" width="100%">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=65D9C5&center=true&vCenter=true&width=720&lines=Business+Analytics+%7C+Data+Intelligence;Exploring+Supply+Chain+%26+Inventory+Analytics;Building+Workforce+%26+HR+Analytics;Turning+Data+Into+Business+Decisions" alt="Animated introduction">
+
 # Aryan Dhawan
 
 ### Business Analytics · Data Intelligence · Business Intelligence
@@ -65,6 +67,14 @@ Exploring employee turnover patterns, department-level trends, workforce charact
 | Programming | Python for data preparation and analysis |
 | Visualization | Power BI, Power Query, DAX, dashboard design |
 | Business analysis | Problem framing, metric definition, insight communication |
+
+## GitHub contribution animation
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" alt="Animated snake moving through GitHub contribution graph">
+
+</div>
 
 ## How I approach an analytics problem
 
