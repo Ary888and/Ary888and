@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/hero-animated.svg" width="100%" alt="Aryan Dhawan — Business Analytics and Data Intelligence"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/terminal-hero.svg" width="100%" alt="Aryan Dhawan — animated terminal-style analytics profile"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LINKEDIN-A98543?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/Ary888and"><img src="https://img.shields.io/badge/GITHUB-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-<img src="https://img.shields.io/badge/BASED_IN-INDIA-1C3447?style=flat-square" alt="Based in India"/>
+<img src="https://img.shields.io/badge/BASED_IN-INDIA-A98543?style=flat-square" alt="Based in India"/>
 
-**BUSINESS ANALYTICS · DATA INTELLIGENCE · BUSINESS INTELLIGENCE**
+**BUSINESS ANALYTICS  ·  BUSINESS INTELLIGENCE  ·  DATA STORYTELLING**
 
-*I turn business questions into clear, evidence-led decisions.*
+*Turning business questions into evidence-led decisions.*
 
 </div>
 
@@ -75,7 +75,7 @@ A planned workforce analysis exploring attrition patterns across tenure, departm
 
 | ANALYZE | QUERY | BUILD | COMMUNICATE |
 |:--:|:--:|:--:|:--:|
-| <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white"/> | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> | <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111"/> |
+| <img src="https://img.shields.io/badge/Excel-A98543?style=flat-square&logo=microsoft-excel&logoColor=white"/> | <img src="https://img.shields.io/badge/MySQL-8F7950?style=flat-square&logo=mysql&logoColor=white"/> | <img src="https://img.shields.io/badge/Python-6F6043?style=flat-square&logo=python&logoColor=white"/> | <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111"/> |
 
 </div>
 
@@ -88,18 +88,6 @@ A planned workforce analysis exploring attrition patterns across tenure, departm
 3. **Choose the right method.** Use analysis that answers the question—not complexity for its own sake.
 4. **Make the insight usable.** Explain the finding in plain business language.
 5. **Separate signal from assumption.** Distinguish correlation, causation, and recommendations.
-
-## 05 / Contribution activity
-
-<div align="center">
-
-**A visual record of consistent learning and building.**
-
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" width="100%" alt="Champagne gold contribution snake on an obsidian grid"/>
-
-<sub>GENERATED AUTOMATICALLY · REFRESHED DAILY · OBSIDIAN & CHAMPAGNE EDITION</sub>
-
-</div>
 
 ## 05 / Education
 
@@ -114,10 +102,6 @@ Interested in analytics projects, business intelligence, and opportunities to le
 <div align="center">
 
 <a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LET'S_CONNECT-D8B66B?style=for-the-badge&logo=linkedin&logoColor=071521" alt="Connect on LinkedIn"/></a>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Ivory contribution snake on an obsidian grid"/>
 
 <sub>CURIOUS BY DESIGN · ANALYTICAL BY NATURE</sub>
 
