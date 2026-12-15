@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-animated.svg" width="100%" alt="Aryan Dhawan — Business Analytics and Data Intelligence"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/hero-animated.svg" width="100%" alt="Aryan Dhawan — Business Analytics and Data Intelligence"/>
 
 <br/>
 
