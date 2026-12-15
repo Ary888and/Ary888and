@@ -1,104 +1,112 @@
 <div align="center">
 
-<img src="assets/hero-animated.svg" alt="Aryan Dhawan — Business Analytics and Data Intelligence" width="100%">
+<img src="assets/hero-animated.svg" width="100%" alt="Aryan Dhawan — Business Analytics and Data Intelligence"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=65D9C5&center=true&vCenter=true&width=720&lines=Business+Analytics+%7C+Data+Intelligence;Exploring+Supply+Chain+%26+Inventory+Analytics;Building+Workforce+%26+HR+Analytics;Turning+Data+Into+Business+Decisions" alt="Animated introduction">
+<br/>
 
-# Aryan Dhawan
+<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Ary888and"><img src="https://img.shields.io/badge/GITHUB-171923?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/BASED_IN-INDIA-1C3447?style=flat-square" alt="Based in India"/>
 
-### Business Analytics · Data Intelligence · Business Intelligence
+**BUSINESS ANALYTICS · DATA INTELLIGENCE · BUSINESS INTELLIGENCE**
 
-**Turning business questions into evidence-led decisions.**
-
-BBA Business Analytics student at Bennett University, building practical analytics projects that connect data, operations, and business decisions.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ary888and-181717?style=for-the-badge&logo=github)](https://github.com/Ary888and)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/info-aryan-dhawan/)
+*I turn business questions into clear, evidence-led decisions.*
 
 </div>
 
 ---
 
-## About me
+## 01 / Profile
 
-I’m interested in how organizations use data to understand performance, identify operational problems, and make better decisions. My approach is to start with the business question, examine the quality of the data, analyze the evidence, and communicate practical recommendations.
+I’m a BBA Business Analytics student at **Bennett University** (Class of 2027), interested in using data to understand business performance, improve operations, and support better decisions.
 
-- **Education:** BBA in Business Analytics, Bennett University (expected 2027).
-- **Focus:** Business analysis, data analytics, and business intelligence.
-- **Tools I’m building with:** Excel, MySQL / SQL, Python, and Power BI.
-- **Areas of interest:** Customer analytics, supply chain operations, inventory planning, and workforce analytics.
+My work starts with the business question—not the chart. I focus on preparing reliable data, defining useful metrics, exploring patterns, and communicating what the evidence can and cannot tell us.
 
-## Featured project
+| Current focus | What I’m building |
+|:--|:--|
+| Analytics toolkit | Excel · SQL / MySQL · Python · Power BI |
+| Business domains | Customer retention · Supply chain · Workforce analytics |
+| Approach | Define → Prepare → Analyze → Explain → Recommend |
 
-### [AI Telecom Customer Churn Analytics](https://github.com/Ary888and/AI-Telecom-Customer-Churn-Analytics)
+## 02 / Selected work
 
-A Power BI business-intelligence project exploring telecom customer churn and customer-retention questions.
+### 01 — Customer intelligence
 
-**What the project covers**
-- Customer churn and retention analysis.
-- Customer segmentation by contract, service, payment method, and tenure.
-- Power Query data preparation and DAX-based reporting.
-- Dashboard views for executive overview, customer segmentation, predictive analytics, and retention strategy.
+<a href="https://github.com/Ary888and/AI-Telecom-Customer-Churn-Analytics"><img src="assets/project-churn.svg" width="100%" alt="Telecom customer churn Power BI dashboard preview"/></a>
 
-**Tools:** Power BI · Power Query · DAX · Business Analysis
+**[AI Telecom Customer Churn Analytics →](https://github.com/Ary888and/AI-Telecom-Customer-Churn-Analytics)**
 
-**Dashboard figures:** The report currently displays 7,043 customers, 1,869 churned customers, and a 26.54% churn rate. These are descriptive dashboard figures, not evidence of predictive-model accuracy or causal impact.
+A Power BI project examining customer churn, contract patterns, service choices, tenure, and retention questions.
 
-## Projects in progress
+- **Tools:** Power BI · Power Query · DAX
+- **Dataset figures shown in the report:** 7,043 customers · 1,869 churned · 26.54% churn
+- **Business question:** Which customer segments show different churn patterns, and where should retention analysis look closer?
 
-### Supply Chain & Inventory Optimization
-Investigating inventory availability, excess stock, stockout risk, supplier delivery performance, and warehouse efficiency.
+<sub>These are descriptive dashboard figures—not predictive accuracy or proof of causal impact.</sub>
 
-**Planned tools:** Excel · MySQL / SQL · Python · Power BI
+### 02 — Operations intelligence
 
-### HR Analytics & Employee Attrition
-Exploring employee turnover patterns, department-level trends, workforce characteristics, and retention opportunities.
+<img src="assets/project-supply-chain.svg" width="100%" alt="Supply chain analytics dashboard concept preview"/>
 
-**Planned tools:** Excel · MySQL / SQL · Python · Power BI
+**Supply Chain & Inventory Optimization** · <em>In development</em>
 
-*These projects are in progress. Findings and recommendations will be added after the analysis is completed and validated.*
+A planned analysis of inventory health, stockout exposure, slow-moving products, supplier reliability, and replenishment performance.
 
-## Skills & learning
+- **Tools planned:** Excel · MySQL / SQL · Python · Power BI
+- **Business question:** Where is working capital tied up, and what operational patterns may be linked to stock availability?
 
-| Area | Current focus |
-|---|---|
-| Spreadsheet analysis | Excel, data cleaning, PivotTables, KPI reporting |
-| Querying | MySQL, SQL joins, aggregations, and analytical queries |
-| Programming | Python for data preparation and analysis |
-| Visualization | Power BI, Power Query, DAX, dashboard design |
-| Business analysis | Problem framing, metric definition, insight communication |
+### 03 — People intelligence
 
-## GitHub contribution animation
+<img src="assets/project-hr-analytics.svg" width="100%" alt="HR analytics dashboard concept preview"/>
+
+**HR Analytics & Employee Attrition** · <em>In development</em>
+
+A planned workforce analysis exploring attrition patterns across tenure, departments, job roles, overtime, and employee experience indicators.
+
+- **Dataset planned:** IBM HR Analytics Employee Attrition & Performance (fictional/synthetic records)
+- **Tools planned:** Excel · MySQL / SQL · Python · Power BI
+- **Business question:** Which workforce segments show different attrition patterns, and what should HR investigate further?
+
+<sub>Supply chain and HR visuals are design previews only. Metrics and findings will be populated after the underlying analysis is completed and validated.</sub>
+
+## 03 / Toolkit
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" alt="Animated snake moving through GitHub contribution graph">
+| ANALYZE | QUERY | BUILD | COMMUNICATE |
+|:--:|:--:|:--:|:--:|
+| <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white"/> | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> | <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111"/> |
 
 </div>
 
-## How I approach an analytics problem
+**Working knowledge:** data cleaning · PivotTables · KPI reporting · SQL joins and aggregations · Python data preparation · Power Query · DAX · dashboard design · business problem framing.
 
-1. **Define the business question** — clarify the decision the analysis should support.
-2. **Understand the data** — review sources, fields, quality, and limitations.
-3. **Prepare and analyze** — clean the data and use methods suited to the question.
-4. **Communicate findings** — explain what the evidence shows in clear business language.
-5. **Recommend next steps** — suggest practical actions and state assumptions.
+## 04 / My analysis principles
 
-## Education
+1. **Start with the decision.** Define the business problem and the audience.
+2. **Respect the data.** Check source, quality, definitions, and limitations.
+3. **Choose the right method.** Use analysis that answers the question—not complexity for its own sake.
+4. **Make the insight usable.** Explain the finding in plain business language.
+5. **Separate signal from assumption.** Distinguish correlation, causation, and recommendations.
+
+## 05 / Education
 
 **Bennett University**  
-Bachelor of Business Administration (BBA) — Business Analytics  
+Bachelor of Business Administration — Business Analytics  
 Expected graduation: 2027
 
-## Connect
+## 06 / Connect
 
-- **GitHub:** [@Ary888and](https://github.com/Ary888and)
-- **LinkedIn:** [Aryan Dhawan](https://www.linkedin.com/in/info-aryan-dhawan/)
-
----
+Interested in analytics projects, business intelligence, and opportunities to learn through real business problems.
 
 <div align="center">
 
-*Learn continuously. Analyze thoughtfully. Build with purpose.*
+<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LET'S_CONNECT-65DCC6?style=for-the-badge&logo=linkedin&logoColor=071521" alt="Connect on LinkedIn"/></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation"/>
+
+<sub>CURIOUS BY DESIGN · ANALYTICAL BY NATURE</sub>
 
 </div>
