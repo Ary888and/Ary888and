@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/story-hero.svg" width="100%" alt="Aryan Dhawan — From better questions to clearer decisions"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=850&color=D8B66B&center=true&vCenter=true&width=850&lines=Hello%2C+I'm+Aryan+Dhawan;Business+Analytics+%7C+Data+Intelligence;Curiosity+into+insight.+Insight+into+impact." alt="Animated introduction: Aryan Dhawan, Business Analytics and Data Intelligence"/>
+
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/animated-hero.svg" width="100%" alt="Animated abstract data terminal and connected analytics signals"/>
 
 <a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LINKEDIN-D8B66B?style=for-the-badge&logo=linkedin&logoColor=111111" alt="LinkedIn"/></a>
 <a href="https://github.com/Ary888and"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=F4EBD7" alt="GitHub"/></a>
@@ -22,7 +24,7 @@ My interest in analytics comes from a simple idea: behind every business problem
 I’m building my skills at the intersection of business understanding and data: learning the tools, asking better questions, and creating projects that connect analysis with practical decisions.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/journey.svg" width="100%" alt="My journey: curiosity, analysis, insight, impact"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/animated-journey.svg" width="100%" alt="Animated journey: curiosity, analysis, insight, impact"/>
 </div>
 
 ## Chapter 01 — What drives me
@@ -67,6 +69,12 @@ Exploring workforce attrition patterns across tenure, departments, job roles, ov
 **Tools planned:** Excel · MySQL / SQL · Python · Power BI
 
 <sub>Development previews are concepts, not completed analyses. Findings and metrics will be added after validation.</sub>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/animated-signal.svg" width="100%" alt="Animated data signal divider"/>
+
+</div>
 
 ## Chapter 03 — My toolkit
 
@@ -115,7 +123,7 @@ I’m continuing to learn, build, and refine—one question, one dataset, and on
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/story-footer.svg" width="100%" alt="The next chapter is built, not predicted."/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/main/assets/animated-footer.svg" width="100%" alt="Animated closing banner: the next chapter is built, not predicted."/>
 
 <a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LET'S_CONNECT-D8B66B?style=for-the-badge&logo=linkedin&logoColor=111111" alt="Let's connect on LinkedIn"/></a>
 
