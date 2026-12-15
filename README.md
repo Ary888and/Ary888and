@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Aryan Dhawan — Business Analytics, Data Intelligence, Research and Strategy" width="100%">
+<img src="assets/header.svg" alt="Aryan Dhawan — Business Analytics and Data Intelligence" width="100%">
 
 # Aryan Dhawan
 
-### Business Analytics · Data Intelligence · Research & Strategy
+### Business Analytics · Data Intelligence · Business Intelligence
 
-Turning business questions into structured analysis, useful insights, and clearer decisions.
+**Turning business questions into evidence-led decisions.**
+
+BBA Business Analytics student at Bennett University, building practical analytics projects that connect data, operations, and business decisions.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ary888and-181717?style=for-the-badge&logo=github)](https://github.com/Ary888and)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/info-aryan-dhawan/)
@@ -15,84 +17,78 @@ Turning business questions into structured analysis, useful insights, and cleare
 
 ---
 
-## About
+## About me
 
-I’m interested in the intersection of business, data, and technology — especially how analysis can help people understand problems, evaluate opportunities, and make informed decisions.
+I’m interested in how organizations use data to understand performance, identify operational problems, and make better decisions. My approach is to start with the business question, examine the quality of the data, analyze the evidence, and communicate practical recommendations.
 
-- **Focus areas:** Business analytics, data intelligence, research, and strategy.
-- **Business intelligence:** Power BI, Power Query, and DAX.
-- **Interests:** Customer analytics, retention strategy, and AI-enabled decision support.
-- **Working style:** Define the question, understand the data, analyze carefully, and communicate findings clearly.
+- **Education:** BBA in Business Analytics, Bennett University (expected 2027).
+- **Focus:** Business analysis, data analytics, and business intelligence.
+- **Tools I’m building with:** Excel, MySQL / SQL, Python, and Power BI.
+- **Areas of interest:** Customer analytics, supply chain operations, inventory planning, and workforce analytics.
 
-## Featured projects
+## Featured project
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [AI Telecom Customer Churn Analytics](https://github.com/Ary888and/AI-Telecom-Customer-Churn-Analytics)
 
-### AI Telecom Customer Churn Analytics
+A Power BI business-intelligence project exploring telecom customer churn and customer-retention questions.
 
-An enterprise Power BI business-intelligence project focused on telecom customer churn, customer retention strategy, and business analysis.
+**What the project covers**
+- Customer churn and retention analysis.
+- Customer segmentation by contract, service, payment method, and tenure.
+- Power Query data preparation and DAX-based reporting.
+- Dashboard views for executive overview, customer segmentation, predictive analytics, and retention strategy.
 
-**Tools & focus:** Power BI · Power Query · DAX · Business Analysis
+**Tools:** Power BI · Power Query · DAX · Business Analysis
 
-[Explore the repository →](https://github.com/Ary888and/AI-Telecom-Customer-Churn-Analytics)
+**Dashboard figures:** The report currently displays 7,043 customers, 1,869 churned customers, and a 26.54% churn rate. These are descriptive dashboard figures, not evidence of predictive-model accuracy or causal impact.
 
-</td>
-<td width="50%" valign="top">
+## Projects in progress
 
-### VistawealthAI
+### Supply Chain & Inventory Optimization
+Investigating inventory availability, excess stock, stockout risk, supplier delivery performance, and warehouse efficiency.
 
-Personal website project.
+**Planned tools:** Excel · MySQL / SQL · Python · Power BI
 
-[Explore the repository →](https://github.com/Ary888and/VistawealthAI)
+### HR Analytics & Employee Attrition
+Exploring employee turnover patterns, department-level trends, workforce characteristics, and retention opportunities.
 
-</td>
-</tr>
-</table>
+**Planned tools:** Excel · MySQL / SQL · Python · Power BI
 
-### KECO — Environmental Intelligence Platform
+*These projects are in progress. Findings and recommendations will be added after the analysis is completed and validated.*
 
-An AI-powered environmental intelligence platform described in the repository as combining environmental data, real-time analytics, AQI intelligence, public-health guidance, and AI-powered explanations.
+## Skills & learning
 
-[Explore the repository →](https://github.com/Ary888and/KECO)
-
-## Areas of interest
-
-| Area | What I explore |
+| Area | Current focus |
 |---|---|
-| Business analytics | Business questions, KPIs, and decision support |
-| Data intelligence | Data preparation, analysis, and reporting |
-| Business intelligence | Dashboards, Power Query, and DAX |
-| Research & strategy | Structured research and insight synthesis |
-| Customer analytics | Churn, retention, and customer behaviour |
+| Spreadsheet analysis | Excel, data cleaning, PivotTables, KPI reporting |
+| Querying | MySQL, SQL joins, aggregations, and analytical queries |
+| Programming | Python for data preparation and analysis |
+| Visualization | Power BI, Power Query, DAX, dashboard design |
+| Business analysis | Problem framing, metric definition, insight communication |
 
-## My approach
+## How I approach an analytics problem
 
-1. **Frame the problem** — understand the question and the desired outcome.
-2. **Examine the data** — check sources, structure, quality, and assumptions.
-3. **Analyze** — choose methods that fit the business question.
-4. **Communicate** — make findings understandable and actionable.
-5. **Iterate** — document limitations and identify the next question.
+1. **Define the business question** — clarify the decision the analysis should support.
+2. **Understand the data** — review sources, fields, quality, and limitations.
+3. **Prepare and analyze** — clean the data and use methods suited to the question.
+4. **Communicate findings** — explain what the evidence shows in clear business language.
+5. **Recommend next steps** — suggest practical actions and state assumptions.
 
-## GitHub activity
+## Education
 
-<div align="center">
-
-[![Aryan's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ary888and&theme=github-compact&hide_border=true&area=true)](https://github.com/Ary888and)
-
-</div>
+**Bennett University**  
+Bachelor of Business Administration (BBA) — Business Analytics  
+Expected graduation: 2027
 
 ## Connect
 
 - **GitHub:** [@Ary888and](https://github.com/Ary888and)
 - **LinkedIn:** [Aryan Dhawan](https://www.linkedin.com/in/info-aryan-dhawan/)
-- **X:** [@aryan22858428](https://x.com/aryan22858428)
 
 ---
 
 <div align="center">
 
-*Build with clarity. Analyze with purpose. Improve continuously.*
+*Learn continuously. Analyze thoughtfully. Build with purpose.*
 
 </div>
