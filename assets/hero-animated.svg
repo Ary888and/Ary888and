@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Aryan Dhawan — Data Intelligence</title>
+<desc id="desc">A cinematic dark navy animated data visualization with flowing signal lines, orbiting data nodes, and an illuminated analytics grid.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".55" stop-color="#0b1b2c"/><stop offset="1" stop-color="#10152b"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#35e0c1" stop-opacity="0"/><stop offset=".45" stop-color="#35e0c1"/><stop offset="1" stop-color="#6d8cff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="titleGlow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f2fbff"/><stop offset=".65" stop-color="#a9f5e6"/><stop offset="1" stop-color="#9db4ff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2ed9c0" stop-opacity=".22"/><stop offset="1" stop-color="#2ed9c0" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8eb6ce" stroke-opacity=".10" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect x="1" y="1" width="1198" height="358" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect width="1200" height="360" fill="url(#grid)"/>
+<ellipse cx="930" cy="175" rx="340" ry="260" fill="url(#halo)"/>
+<g opacity=".75" fill="none" stroke="#75a8c7" stroke-opacity=".18">
+  <path d="M700 0V360M780 0V360M860 0V360M940 0V360M1020 0V360M1100 0V360"/>
+  <path d="M650 70H1200M650 150H1200M650 230H1200M650 310H1200"/>
+</g>
+<g transform="translate(0 0)">
+  <path d="M630 300 C760 250 770 90 900 130 S1050 280 1210 100" fill="none" stroke="url(#line)" stroke-width="2.5" opacity=".9">
+    <animate attributeName="stroke-dasharray" values="0 1400;220 1180;0 1400" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="0;-1400" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M620 330 C760 280 820 160 930 185 S1080 250 1210 165" fill="none" stroke="#6e8dff" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="5 10">
+    <animate attributeName="stroke-dashoffset" values="0;-180" dur="12s" repeatCount="indefinite"/>
+  </path>
+</g>
+<g filter="url(#glow)">
+  <circle cx="900" cy="130" r="5" fill="#5ff4d4"><animate attributeName="r" values="3;7;3" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="280" r="4" fill="#8ba5ff"><animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="930" cy="185" r="4" fill="#5ff4d4"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+</g>
+<g transform="translate(920 180)" fill="none" stroke="#65e8d1" stroke-opacity=".35">
+  <ellipse rx="190" ry="75" transform="rotate(-28)"><animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="34s" repeatCount="indefinite"/></ellipse>
+  <ellipse rx="145" ry="110" transform="rotate(55)"><animateTransform attributeName="transform" type="rotate" from="55" to="415" dur="42s" repeatCount="indefinite"/></ellipse>
+</g>
+<g transform="translate(820 92)" opacity=".75">
+  <rect x="0" y="120" width="18" height="54" rx="4" fill="#35d9bd"><animate attributeName="height" values="54;86;54" dur="3.2s" repeatCount="indefinite"/><animate attributeName="y" values="120;88;120" dur="3.2s" repeatCount="indefinite"/></rect>
+  <rect x="30" y="88" width="18" height="86" rx="4" fill="#5b9cff"><animate attributeName="height" values="86;48;86" dur="2.7s" repeatCount="indefinite"/><animate attributeName="y" values="88;126;88" dur="2.7s" repeatCount="indefinite"/></rect>
+  <rect x="60" y="60" width="18" height="114" rx="4" fill="#35d9bd"><animate attributeName="height" values="114;136;114" dur="3.7s" repeatCount="indefinite"/><animate attributeName="y" values="60;38;60" dur="3.7s" repeatCount="indefinite"/></rect>
+  <rect x="90" y="104" width="18" height="70" rx="4" fill="#8c9fff"><animate attributeName="height" values="70;100;70" dur="2.9s" repeatCount="indefinite"/><animate attributeName="y" values="104;74;104" dur="2.9s" repeatCount="indefinite"/></rect>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif">
+  <text x="78" y="84" fill="#6ce8d0" font-size="13" letter-spacing="5" font-weight="600">BUSINESS ANALYTICS / DATA INTELLIGENCE</text>
+  <text x="74" y="160" fill="url(#titleGlow)" font-size="56" font-weight="700" letter-spacing="-1.5">ARYAN DHAWAN</text>
+  <rect x="78" y="184" width="86" height="3" rx="2" fill="#54e4cb"><animate attributeName="width" values="38;110;38" dur="4s" repeatCount="indefinite"/></rect>
+  <text x="78" y="226" fill="#d3e4ef" font-size="20" letter-spacing="1.2">Turning data into decisions.</text>
+  <text x="78" y="268" fill="#91aabd" font-size="14" letter-spacing="2">SQL  ·  PYTHON  ·  POWER BI  ·  EXCEL</text>
+  <text x="78" y="316" fill="#5a7c91" font-size="10" letter-spacing="3">CURIOUS BY DESIGN  /  ANALYTICAL BY NATURE</text>
+</g>
+<g opacity=".6"><circle cx="1140" cy="48" r="2" fill="#70f1d8"><animate attributeName="opacity" values=".15;1;.15" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="730" cy="48" r="2" fill="#9ab1ff"><animate attributeName="opacity" values="1;.15;1" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="1140" cy="320" r="2" fill="#70f1d8"><animate attributeName="opacity" values=".15;1;.15" dur="2.2s" repeatCount="indefinite"/></circle></g>
+</g>
+<rect x="1" y="1" width="1198" height="358" rx="22" fill="none" stroke="#5fdcc9" stroke-opacity=".35"/>
+</svg>
