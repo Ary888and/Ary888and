@@ -14,7 +14,7 @@
 
 </div>
 
-## 05 / Contribution activity
+## ACTIVITY / CONTRIBUTION GRAPH
 
 <div align="center">
 
