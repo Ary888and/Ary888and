@@ -89,6 +89,18 @@ A planned workforce analysis exploring attrition patterns across tenure, departm
 4. **Make the insight usable.** Explain the finding in plain business language.
 5. **Separate signal from assumption.** Distinguish correlation, causation, and recommendations.
 
+## 05 / Contribution activity
+
+<div align="center">
+
+**A small visual record of consistent learning and building.**
+
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" width="100%" alt="Teal contribution snake animation on a dark GitHub contribution grid"/>
+
+<sub>GENERATED AUTOMATICALLY · REFRESHED DAILY · DARK TEAL EDITION</sub>
+
+</div>
+
 ## 05 / Education
 
 **Bennett University**  
@@ -105,7 +117,7 @@ Interested in analytics projects, business intelligence, and opportunities to le
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Indigo contribution snake animation on a dark GitHub contribution grid"/>
 
 <sub>CURIOUS BY DESIGN · ANALYTICAL BY NATURE</sub>
 
