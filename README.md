@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Aryan Dhawan — Business Analytics and Data Intelligence" width="100%">
+<img src="assets/hero-animated.svg" alt="Aryan Dhawan — Business Analytics and Data Intelligence" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=65D9C5&center=true&vCenter=true&width=720&lines=Business+Analytics+%7C+Data+Intelligence;Exploring+Supply+Chain+%26+Inventory+Analytics;Building+Workforce+%26+HR+Analytics;Turning+Data+Into+Business+Decisions" alt="Animated introduction">
 
