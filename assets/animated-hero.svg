@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Aryan Dhawan — animated analytics portfolio</title><desc id="desc">Abstract animated data streams, a terminal panel, and connected nodes. No portrait or human figure.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d151c"/><stop offset="1" stop-color="#202b33"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8f7040"/><stop offset=".5" stop-color="#f2d99e"/><stop offset="1" stop-color="#b18b50"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#d8b66b" stop-opacity=".24"/><stop offset="1" stop-color="#d8b66b" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+<circle cx="940" cy="185" r="255" fill="url(#halo)"/>
+<g opacity=".13" stroke="#d8b66b" stroke-width="1"><path d="M0 65H1200M0 130H1200M0 195H1200M0 260H1200M0 325H1200"/><path d="M80 0V390M160 0V390M240 0V390M320 0V390M400 0V390M480 0V390M560 0V390M640 0V390M720 0V390M800 0V390M880 0V390M960 0V390M1040 0V390M1120 0V390"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="76" y="78" fill="#d8b66b" font-size="14" letter-spacing="4" font-weight="700">BUSINESS ANALYTICS / DATA INTELLIGENCE</text>
+ <text x="72" y="157" fill="#f4ebd7" font-size="56" font-weight="700">Aryan Dhawan</text>
+ <text x="76" y="205" fill="#d9e0e2" font-size="22">From better questions to clearer decisions.</text>
+ <text x="76" y="290" fill="#b8c1c5" font-size="13" letter-spacing="2">CURIOSITY  →  ANALYSIS  →  INSIGHT  →  IMPACT</text>
+ <rect x="76" y="316" width="310" height="2" rx="1" fill="#5e5138"/><rect x="76" y="316" width="90" height="2" rx="1" fill="#f2d99e"><animate attributeName="width" values="35;310;35" dur="5s" repeatCount="indefinite"/></rect>
+</g>
+<g transform="translate(750 74)">
+ <rect x="0" y="0" width="385" height="250" rx="16" fill="#0a1117" stroke="#80683e" stroke-opacity=".8"/>
+ <path d="M0 42H385" stroke="#80683e" stroke-opacity=".6"/>
+ <circle cx="22" cy="21" r="5" fill="#d8b66b"/><circle cx="40" cy="21" r="5" fill="#7b8d91"/><circle cx="58" cy="21" r="5" fill="#53656c"/>
+ <text x="22" y="72" fill="#d8b66b" font-family="monospace" font-size="12">$ explore --business-question</text>
+ <text x="22" y="105" fill="#d9e0e2" font-family="monospace" font-size="12">loading data signals...</text>
+ <g fill="#d8b66b" opacity=".8"><rect x="22" y="130" width="7" height="24" rx="2"><animate attributeName="height" values="12;48;12" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="142;106;142" dur="1.7s" repeatCount="indefinite"/></rect><rect x="40" y="130" width="7" height="24" rx="2"><animate attributeName="height" values="36;12;36" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="118;142;118" dur="1.3s" repeatCount="indefinite"/></rect><rect x="58" y="130" width="7" height="24" rx="2"><animate attributeName="height" values="18;42;18" dur="2s" repeatCount="indefinite"/><animate attributeName="y" values="136;112;136" dur="2s" repeatCount="indefinite"/></rect><rect x="76" y="130" width="7" height="24" rx="2"><animate attributeName="height" values="42;18;42" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="112;136;112" dur="1.5s" repeatCount="indefinite"/></rect></g>
+ <path d="M112 150 C145 130 164 172 195 145 S246 126 278 145 S330 122 360 136" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3s" repeatCount="indefinite"/></path>
+ <text x="22" y="190" fill="#8fa0a5" font-family="monospace" font-size="11">insight.status = "discovering"</text>
+ <circle cx="344" cy="215" r="5" fill="#d8b66b"><animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></circle>
+ <text x="22" y="220" fill="#d8b66b" font-family="monospace" font-size="11">ready for the next question_</text>
+</g>
+<g fill="none" stroke="#d8b66b" stroke-width="1.5" opacity=".65"><path d="M680 115 C710 115 710 65 750 65"/><path d="M670 265 C710 265 710 300 750 300"/></g>
+<g fill="#f2d99e"><circle cx="680" cy="115" r="4"><animate attributeName="r" values="3;7;3" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="670" cy="265" r="4"><animate attributeName="r" values="3;7;3" dur="1.9s" repeatCount="indefinite"/></circle></g>
+</svg>
