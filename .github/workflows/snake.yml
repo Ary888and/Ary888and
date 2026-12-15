@@ -1,4 +1,4 @@
-name: Generate premium contribution snake
+name: Generate gold and ivory contribution snake
 
 on:
   schedule:
@@ -20,13 +20,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate custom dark contribution animation
+      - name: Generate custom obsidian and champagne-gold animation
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=%2365E6D0&color_dots=%230B1424,%23162B3A,%23234B5A,%233A8F8B,%2378F0D5
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2396A9FF&color_dots=%230B1424,%23162B3A,%232B3556,%23566EC0,%2396A9FF
+            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=%23E6C77A&color_dots=%230B0C10,%231C1A17,%233B3021,%237C6134,%23D8B66B
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FFF1D2&color_dots=%230B0C10,%231C1A17,%233A3429,%238F7950,%23E8D9B5
 
       - name: Publish animation to output branch
         uses: peaceiris/actions-gh-pages@v3
