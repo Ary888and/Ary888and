@@ -4,8 +4,8 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/Ary888and"><img src="https://img.shields.io/badge/GITHUB-171923?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LINKEDIN-A98543?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Ary888and"><img src="https://img.shields.io/badge/GITHUB-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://img.shields.io/badge/BASED_IN-INDIA-1C3447?style=flat-square" alt="Based in India"/>
 
 **BUSINESS ANALYTICS · DATA INTELLIGENCE · BUSINESS INTELLIGENCE**
@@ -95,9 +95,9 @@ A planned workforce analysis exploring attrition patterns across tenure, departm
 
 **A small visual record of consistent learning and building.**
 
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" width="100%" alt="Teal contribution snake animation on a dark GitHub contribution grid"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" width="100%" alt="Champagne gold contribution snake on an obsidian grid"/>
 
-<sub>GENERATED AUTOMATICALLY · REFRESHED DAILY · DARK TEAL EDITION</sub>
+<sub>GENERATED AUTOMATICALLY · REFRESHED DAILY · OBSIDIAN & CHAMPAGNE EDITION</sub>
 
 </div>
 
@@ -113,11 +113,11 @@ Interested in analytics projects, business intelligence, and opportunities to le
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LET'S_CONNECT-65DCC6?style=for-the-badge&logo=linkedin&logoColor=071521" alt="Connect on LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/info-aryan-dhawan/"><img src="https://img.shields.io/badge/LET'S_CONNECT-D8B66B?style=for-the-badge&logo=linkedin&logoColor=071521" alt="Connect on LinkedIn"/></a>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Indigo contribution snake animation on a dark GitHub contribution grid"/>
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Ivory contribution snake on an obsidian grid"/>
 
 <sub>CURIOUS BY DESIGN · ANALYTICAL BY NATURE</sub>
 
