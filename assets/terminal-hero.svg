@@ -16,25 +16,47 @@
  <circle cx="28" cy="27" r="5" fill="#D8B66B"/><circle cx="47" cy="27" r="5" fill="#A18A5D"/><circle cx="66" cy="27" r="5" fill="#FFF1D2" opacity=".7"/>
  <text x="92" y="32" fill="#A99B7D" font-family="monospace" font-size="11" letter-spacing="2">ARYAN.DHAWAN / PROFILE.SYS</text>
  <text x="1120" y="32" fill="#9D8758" font-family="monospace" font-size="10" text-anchor="end">SESSION: ACTIVE</text>
- <!-- ASCII monogram panel -->
+ <!-- Personal ASCII portrait, generated from the supplied profile photo -->
  <rect x="42" y="78" width="420" height="342" rx="13" fill="#0C0D0F" stroke="#8D7141" stroke-opacity=".55"/>
- <text x="66" y="108" fill="#D8B66B" font-family="monospace" font-size="11" letter-spacing="1.8">[ IDENTITY / 001 ]</text>
- <g font-family="monospace" font-size="15" fill="#D8B66B" opacity=".9">
-  <text x="83" y="162">       ░░░░░░░░░       </text>
-  <text x="83" y="182">    ░░▒▒▓▓▓▓▓▓▒▒░░    </text>
-  <text x="83" y="202">  ░▒▓▓▓░░░░░░░▓▓▓▒░  </text>
-  <text x="83" y="222"> ░▒▓▓░  ░▒▒░  ░▓▓▒░ </text>
-  <text x="83" y="242"> ░▒▓▓░  ░▒▒░  ░▓▓▒░ </text>
-  <text x="83" y="262">  ░▒▓▓▓▒░░░░▒▓▓▓▒░  </text>
-  <text x="83" y="282">    ░▒▓▓▓▓▓▓▓▓▒░    </text>
-  <text x="83" y="302">       ░▒▓▓▒░       </text>
-  <text x="83" y="322">  ░▒▓▓▒░    ░▒▓▓▒░  </text>
-  <text x="83" y="342"> ░▒▓▓▒░      ░▒▓▓▒░ </text>
-  <text x="83" y="362">░▒▓▓▒░        ░▒▓▓▒░</text>
+ <text x="66" y="108" fill="#D8B66B" font-family="monospace" font-size="11" letter-spacing="1.8">[ IDENTITY / ARYAN DHAWAN ]</text>
+ <g font-family="monospace" font-size="7.5" letter-spacing=".28" fill="url(#gold)" text-anchor="middle">
+ <text x="252" y="143">------=============+++++++++++++++++++++=============-----</text>
+ <text x="252" y="150.7">-----==========++++++++++++=++++++++++++++++===========---</text>
+ <text x="252" y="158.4">---========+++++++++++++=-..:-----=++++++++++++===========</text>
+ <text x="252" y="166.1">--========+++++++++++=-.           :++++++++++++++========</text>
+ <text x="252" y="173.8">========+++++++++++-.               .=++++++++++++++======</text>
+ <text x="252" y="181.5">=======+++++++++++=                   =******+++++++++====</text>
+ <text x="252" y="189.2">=====+++++++++++++:       ...         .*********+++++++===</text>
+ <text x="252" y="196.9">====++++++++*****+    .-:...          .***********++++++==</text>
+ <text x="252" y="204.6">===+++++++********:  =++#+:           :************++++++=</text>
+ <text x="252" y="212.3">===++++++*********=  *+=-:==-:.   .-  -######*******++++++</text>
+ <text x="252" y="220">==++++++******####*..*=-:.:=*-.....=. =########*****++++++</text>
+ <text x="252" y="227.7">==+++++*****#######+:*##**##@=:==--=-.*#########*****+++++</text>
+ <text x="252" y="235.4">==+++++****#########+#%@@@#%@+:+*+=+-.#%%%#######*****++++</text>
+ <text x="252" y="243.10000000000002">=+++++****#######%%%#*##%%%+=..++-:==*%%%%%%######*****+++</text>
+ <text x="252" y="250.8">=+++++****#####%%%%%%+*#%%##+-:-=::-#%%%%%%%%######****+++</text>
+ <text x="252" y="258.5">=++++****#####%%%%%%%**###**=-:::::=%@%%%%%%%%#####*****++</text>
+ <text x="252" y="266.2">=++++****####%%%%%%%@%=+*%%#*+-:-:=%@%%%%%%%%######****++</text>
+ <text x="252" y="273.9">=++++***#####%%%%%%@@@%+:===--:...  -@%%%%%%%%%######***++</text>
+ <text x="252" y="281.6">=++++***####%%%%%%@@@@@=:.          .%@%%%%%%%%#####****++</text>
+ <text x="252" y="289.3">=++++***####%%%%%%%@@@@+ ..          .+%@%%%%%%#####****++</text>
+ <text x="252" y="297">=++++***####%%%%%%%@@@@#               .-*%%%%%#####****++</text>
+ <text x="252" y="304.70000000000005">=++++***#####%%%%@@%%*-.                  .-+#%%###****+++</text>
+ <text x="252" y="312.4">==+++****#####%%*+-:                          :+###****+++</text>
+ <text x="252" y="320.1">==++++***#####=.                                .-*****+++</text>
+ <text x="252" y="327.8">===+++*****#*.                                     =**++++</text>
+ <text x="252" y="335.5">===++++*****.                                       -*++++</text>
+ <text x="252" y="343.20000000000005">====++++***=                                         =++++</text>
+ <text x="252" y="350.9">====+++++**.                                          +++=</text>
+ <text x="252" y="358.6">=====++++++                                           :+==</text>
+ <text x="252" y="366.3">-=====++++=                                            ===</text>
+ <text x="252" y="374">-======+++=                                            -==</text>
+ <text x="252" y="381.70000000000005">--=======+-                                            :==</text>
+ <text x="252" y="389.4">----=====+-                                            .=-</text>
+ <text x="252" y="397.1">----======-                                            .--</text>
  </g>
- <path d="M92 385H410" stroke="#D8B66B" stroke-opacity=".3"/>
- <text x="92" y="404" fill="#F4EBD7" font-family="monospace" font-size="10" letter-spacing="2">AD  /  BUSINESS ANALYTICS</text>
- <circle cx="421" cy="101" r="3" fill="#E6C77A" filter="url(#glow)"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
+ <path d="M76 400H428" stroke="#D8B66B" stroke-opacity=".3"/>
+ <text x="252" y="413" fill="#F4EBD7" font-family="monospace" font-size="9" letter-spacing="1.2" text-anchor="middle">BUSINESS ANALYTICS · INDIA</text>
  <!-- info card -->
  <rect x="490" y="78" width="668" height="342" rx="13" fill="#0C0D0F" stroke="#8D7141" stroke-opacity=".55"/>
  <text x="520" y="109" fill="#D8B66B" font-family="monospace" font-size="11" letter-spacing="1.8">$ neofetch --profile</text>
