@@ -14,6 +14,18 @@
 
 </div>
 
+## 05 / Contribution activity
+
+<div align="center">
+
+**A visual record of consistent learning and building.**
+
+<img src="https://raw.githubusercontent.com/Ary888and/Ary888and/output/github-contribution-grid-snake.svg" width="100%" alt="Champagne gold contribution snake on an obsidian grid"/>
+
+<sub>GENERATED AUTOMATICALLY · REFRESHED DAILY · OBSIDIAN & CHAMPAGNE EDITION</sub>
+
+</div>
+
 ---
 
 ## 01 / Profile
