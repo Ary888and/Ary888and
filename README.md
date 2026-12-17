@@ -50,13 +50,17 @@ A completed analytics project exploring customer churn, contract patterns, servi
 
 ### 02 / Operations intelligence
 
-<img src="assets/project-supply-chain.svg" width="100%" alt="Supply chain inventory dashboard concept preview"/>
+<a href="https://github.com/Ary888and/CHAINIQ-Supply-Chain-Analytics-Copy"><img src="https://raw.githubusercontent.com/Ary888and/CHAINIQ-Supply-Chain-Analytics-Copy/main/dashboard/images/Screenshot%202026-12-16%20230238.png" width="100%" alt="CHAINIQ supply chain executive overview dashboard"/></a>
 
-**Supply Chain & Inventory Optimization** · *In development*
+**[CHAINIQ — Supply Chain & Inventory Optimization →](https://github.com/Ary888and/CHAINIQ-Supply-Chain-Analytics-Copy)**
 
-Exploring inventory health, stockout exposure, slow-moving products, supplier reliability, and replenishment performance.
+An end-to-end supply-chain analytics portfolio project featuring an interactive, three-page dashboard covering executive performance, inventory and replenishment, supplier performance, and demand trends. It combines data analysis with operational KPIs to support clearer inventory and supplier decisions.
 
-**Tools planned:** Excel · MySQL / SQL · Python · Power BI
+**Tools:** Python · SQL / MySQL · Power BI · Excel · Plotly
+
+**Project highlights:** 91,250 simulated daily records · 50 SKUs · 5 warehouses · 10 suppliers · 4 regions.
+
+*Data note: the dataset is simulated for portfolio analysis. The project README documents assumptions and interpretation limits.*
 
 ### 03 / People intelligence
 
